@@ -1,5 +1,11 @@
 # core-uuid
 
+[![npm version](https://img.shields.io/npm/v/core-uuid.svg)](https://www.npmjs.com/package/core-uuid)
+[![npm downloads](https://img.shields.io/npm/dm/core-uuid.svg)](https://www.npmjs.com/package/core-uuid)
+[![GitHub license](https://img.shields.io/github/license/dnspascal/core-uuid.svg)](https://github.com/dnspascal/core-uuid/blob/main/LICENSE)
+[![CI](https://github.com/dnspascal/core-uuid/actions/workflows/test.yml/badge.svg)](https://github.com/dnspascal/core-uuid/actions)
+
+
 > A lightweight, zero-dependency, cryptographically secure UUID generator written in TypeScript.
 
 `core-uuid` provides a fast, reliable, and modern way to generate **UUIDs (v4)** and optionally gives you access to **cryptographically secure random bytes** for other use cases. Perfect for Node.js and browser environments.
