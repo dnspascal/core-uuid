@@ -11,4 +11,4 @@
 
 
 export * from "./uuid/index.js";
-export { getSecureRandomBytes } from "./random/secure-random.js";
+export { getSecureRandomBytes, UUID_BYTES, TOKEN_BYTES } from "./random/secure-random.js";

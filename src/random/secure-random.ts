@@ -1,4 +1,9 @@
+export const UUID_BYTES = 16;
+export const TOKEN_BYTES = 32;
+
+
 /**
+ * 
  * 
  * @param length 
  * @returns 
