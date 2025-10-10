@@ -17,12 +17,19 @@
     "build": "tsc",
     "test": "vitest"
   },
-  "keywords": ["uuid", "typescript", "v4", "secure", "core"],
+  "keywords": [
+    "uuid",
+    "typescript",
+    "v4",
+    "secure",
+    "core"
+  ],
   "author": "Denis Mgaya",
   "license": "ISC",
   "description": "A zero-dependency, secure, and lightweight UUID v4 generator written in TypeScript.",
   "devDependencies": {
     "@types/node": "^24.7.1",
+    "ts-node": "^10.9.2",
     "typescript": "^5.9.3",
     "vitest": "^3.2.4"
   }
