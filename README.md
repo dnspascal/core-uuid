@@ -1,6 +1,7 @@
 # core-uuid
 
-![Tests](https://github.com/dnspascal/core-uuid/actions/workflows/test.yml/badge.svg)
+[![Run Tests](https://github.com/dnspascal/core-uuid/actions/workflows/test.yml/badge.svg)](https://github.com/dnspascal/core-uuid/actions/workflows/test.yml)
+
 
 > A lightweight, zero-dependency, cryptographically secure UUID generator written in TypeScript.
 
