@@ -1,5 +1,7 @@
 # core-uuid
 
+![Tests](https://github.com/dnspascal/core-uuid/actions/workflows/test.yml/badge.svg)
+
 > A lightweight, zero-dependency, cryptographically secure UUID generator written in TypeScript.
 
 `core-uuid` provides a fast, reliable, and modern way to generate **UUIDs (v4)** and optionally gives you access to **cryptographically secure random bytes** for other use cases. Perfect for Node.js and browser environments.
@@ -168,4 +170,3 @@ Feel free to submit a PR or open an issue.
 ## License
 
 [MIT](LICENSE)
-
