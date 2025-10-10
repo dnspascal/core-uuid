@@ -1,0 +1,29 @@
+{
+  "name": "core-uuid",
+  "version": "1.0.0",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "imports": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest"
+  },
+  "keywords": ["uuid", "typescript", "v4", "secure", "core"],
+  "author": "Denis Mgaya",
+  "license": "ISC",
+  "description": "A zero-dependency, secure, and lightweight UUID v4 generator written in TypeScript.",
+  "devDependencies": {
+    "@types/node": "^24.7.1",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
+  }
+}
