@@ -1,36 +1,59 @@
 {
   "name": "core-uuid",
   "version": "1.0.0",
+  "type": "module",
+  "description": "A zero-dependency, secure, and lightweight UUID v4 generator written in TypeScript.",
+  "author": "Denis Mgaya",
+  "license": "MIT",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "exports": {
     ".": {
-      "imports": "./dist/index.js",
+      "import": "./dist/index.js",
       "types": "./dist/index.d.ts"
     }
   },
   "files": [
     "dist",
-    "README.md"
+    "README.md",
+    "LICENSE"
   ],
   "scripts": {
     "build": "tsc",
-    "test": "vitest"
+    "test": "vitest",
+    "test:watch": "vitest --watch",
+    "prepublishOnly": "npm run build",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix"
   },
   "keywords": [
     "uuid",
     "typescript",
     "v4",
     "secure",
-    "core"
+    "core",
+    "crypto",
+    "uuid-v4",
+    "secure-random",
+    "typescript-library",
+    "lightweight"
   ],
-  "author": "Denis Mgaya",
-  "license": "ISC",
-  "description": "A zero-dependency, secure, and lightweight UUID v4 generator written in TypeScript.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dnspascal/core-uuid.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dnspascal/core-uuid/issues"
+  },
+  "homepage": "https://github.com/dnspascal/core-uuid#readme",
   "devDependencies": {
     "@types/node": "^24.7.1",
+    "@typescript-eslint/eslint-plugin": "^8.46.0",
+    "@typescript-eslint/parser": "^8.46.0",
+    "eslint": "^9.37.0",
     "ts-node": "^10.9.2",
     "typescript": "^5.9.3",
+    "typescript-eslint": "^8.46.0",
     "vitest": "^3.2.4"
   }
 }
