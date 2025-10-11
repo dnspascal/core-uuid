@@ -5,7 +5,6 @@
 [![GitHub license](https://img.shields.io/github/license/dnspascal/core-uuid.svg)](https://github.com/dnspascal/core-uuid/blob/main/LICENSE)
 [![CI](https://github.com/dnspascal/core-uuid/actions/workflows/test.yml/badge.svg)](https://github.com/dnspascal/core-uuid/actions)
 
-
 > A lightweight, zero-dependency, cryptographically secure UUID generator written in TypeScript.
 
 `core-uuid` provides a fast, reliable, and modern way to generate **UUIDs (v4)** and optionally gives you access to **cryptographically secure random bytes** for other use cases. Perfect for Node.js and browser environments.
@@ -40,11 +39,10 @@ yarn add core-uuid
 ```ts
 import { uuidv4 } from "core-uuid";
 
-(async () => {
-  const id = await uuidv4();
+
+  const id = uuidv4();
   console.log("Generated UUID v4:", id);
   // Example output: "1757c02d-0aff-4b21-884e-0e5a0c22384d"
-})();
 ```
 
 ### 2️⃣ Generate multiple UUIDs
@@ -52,10 +50,9 @@ import { uuidv4 } from "core-uuid";
 ```ts
 import { uuidv4 } from "core-uuid";
 
-(async () => {
-  const uuids = await Promise.all(Array.from({ length: 5 }, () => uuidv4()));
+  const uuids = Array.from({ length: 5 }, () => uuidv4());
   console.log("5 UUIDs:", uuids);
-})();
+;
 ```
 
 ### 3️⃣ Advanced: Secure Random Bytes
@@ -63,18 +60,18 @@ import { uuidv4 } from "core-uuid";
 ```ts
 import { getSecureRandomBytes, UUID_BYTES, TOKEN_BYTES } from "core-uuid";
 
-(async () => {
+
   // Default 16 bytes (same as UUID size)
-  const uuidBytes = await getSecureRandomBytes();
+  const uuidBytes = getSecureRandomBytes();
   console.log("Secure 16 bytes (Uint8Array):", uuidBytes);
 
   // 32-byte random token
-  const tokenBytes = await getSecureRandomBytes(TOKEN_BYTES);
+  const tokenBytes = getSecureRandomBytes(TOKEN_BYTES);
   const tokenHex = Array.from(tokenBytes)
     .map(b => b.toString(16).padStart(2, "0"))
     .join("");
   console.log("Secure 32-byte token (hex):", tokenHex);
-})();
+
 ```
 
 **Output example:**
@@ -88,13 +85,12 @@ Secure 32-byte token (hex): c1f5e9a0dce43f2a9b4e7f1a8d12e3c4b5a6d7e8f9a0b1c2d3e4
 
 ## API
 
-### `uuidv4(): Promise<string>`
+### `uuidv4(): string`
 
 * Returns a **UUID v4 string**.
-* Asynchronous because it uses crypto APIs under the hood.
-* Always RFC 4122 compliant.
+* Synchronous and RFC 4122 compliant.
 
-### `getSecureRandomBytes(length?: number): Promise<Uint8Array>`
+### `getSecureRandomBytes(length?: number): Uint8Array`
 
 * Returns a cryptographically secure `Uint8Array` of specified length.
 * Default: `16` bytes.
